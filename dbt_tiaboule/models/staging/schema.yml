@@ -1,0 +1,94 @@
+version: 2
+
+models:
+  - name: stg_missions
+    description: "Missions nettoyées et standardisées"
+    columns:
+      - name: mission_id
+        description: "Identifiant unique de la mission"
+        tests:
+          - unique
+          - not_null
+      - name: client_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_clients')
+                field: client_id
+      - name: statut
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['réalisé', 'annulé', 'incident', 'planifié']
+
+  - name: stg_clients
+    description: "Clients nettoyés et standardisés"
+    columns:
+      - name: client_id
+        tests:
+          - unique
+          - not_null
+      - name: nom_entreprise
+        tests:
+          - not_null
+      - name: tarif_mission_ht
+        description: "Tarif HT par mission — doit être positif"
+        tests:
+          - not_null
+
+  - name: stg_prestataires
+    description: "Prestataires nettoyés"
+    columns:
+      - name: prestataire_id
+        tests:
+          - unique
+          - not_null
+      - name: nom
+        tests:
+          - not_null
+      - name: disponibilite
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['dispo', 'indispo', 'backup']
+
+  - name: stg_incidents
+    description: "Incidents nettoyés"
+    columns:
+      - name: incident_id
+        tests:
+          - unique
+          - not_null
+      - name: mission_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_missions')
+                field: mission_id
+      - name: gravite
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['mineur', 'majeur', 'critique']
+
+  - name: stg_facturation
+    description: "Facturation nettoyée"
+    columns:
+      - name: facture_id
+        tests:
+          - unique
+          - not_null
+      - name: client_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_clients')
+                field: client_id
+      - name: statut_paiement
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['payée', 'en_retard', 'émise']

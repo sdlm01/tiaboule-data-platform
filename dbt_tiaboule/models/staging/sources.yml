@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: missions
+      - name: clients
+      - name: prestataires
+      - name: incidents
+      - name: facturation

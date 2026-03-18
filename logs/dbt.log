@@ -1,0 +1,100 @@
+[0m23:42:12.401882 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 23:42:12.416322 | 758980c5-5264-4808-bb65-6ecddb74e3ea ==============================
+[0m23:42:12.416322 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:42:12.416742 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'debug': 'False', 'warn_error': 'None', 'introspect': 'True', 'log_cache_events': 'False', 'quiet': 'False', 'empty': 'None', 'profiles_dir': '/Users/samueldiasiluagmail.com/.dbt', 'use_experimental_parser': 'False', 'log_format': 'default', 'indirect_selection': 'eager', 'use_colors': 'True', 'no_print': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'printer_width': '80', 'log_path': 'logs', 'invocation_command': 'dbt init dbt_tiaboule', 'version_check': 'True', 'target_path': 'None', 'fail_fast': 'False'}
+[0m23:42:12.421404 [debug] [MainThread]: Starter project path: /Users/samueldiasiluagmail.com/tiaboule-data-platform/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m23:42:12.423978 [info ] [MainThread]: 
+Your new dbt project "dbt_tiaboule" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:42:12.424142 [info ] [MainThread]: Setting up your profile.
+[0m23:49:27.472454 [info ] [MainThread]: Profile dbt_tiaboule written to /Users/samueldiasiluagmail.com/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m23:49:27.791924 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 435.41733, "process_in_blocks": "0", "process_kernel_time": 0.188881, "process_mem_max_rss": "122552320", "process_out_blocks": "0", "process_user_time": 0.860292}
+[0m23:49:27.793179 [debug] [MainThread]: Command `dbt init` succeeded at 23:49:27.792957 after 435.42 seconds
+[0m23:49:27.793953 [debug] [MainThread]: Flushing usage events
+[0m20:04:13.542865 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:04:13.555712 | fb261d77-723c-48fb-9a1d-b0dd920a5469 ==============================
+[0m20:04:13.555712 [info ] [MainThread]: Running with dbt=1.11.7
+[0m20:04:13.556104 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'version_check': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'invocation_command': 'dbt debug', 'empty': 'None', 'log_path': 'logs', 'static_parser': 'True', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'write_json': 'True', 'introspect': 'True', 'profiles_dir': '/Users/samueldiasiluagmail.com/.dbt', 'log_cache_events': 'False', 'log_format': 'default', 'no_print': 'None', 'partial_parse': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'use_experimental_parser': 'False'}
+[0m20:04:13.564551 [info ] [MainThread]: dbt version: 1.11.7
+[0m20:04:13.564709 [info ] [MainThread]: python version: 3.12.13
+[0m20:04:13.564878 [info ] [MainThread]: python path: /Users/samueldiasiluagmail.com/tiaboule-data-platform/.venv/bin/python3.12
+[0m20:04:13.565124 [info ] [MainThread]: os info: macOS-26.2-arm64-arm-64bit
+[0m20:04:13.639305 [info ] [MainThread]: Using profiles dir at /Users/samueldiasiluagmail.com/.dbt
+[0m20:04:13.639507 [info ] [MainThread]: Using profiles.yml file at /Users/samueldiasiluagmail.com/.dbt/profiles.yml
+[0m20:04:13.639620 [info ] [MainThread]: Using dbt_project.yml file at /Users/samueldiasiluagmail.com/tiaboule-data-platform/dbt_project.yml
+[0m20:04:13.639744 [info ] [MainThread]: Configuration:
+[0m20:04:13.639843 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m20:04:13.639937 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:04:13.640027 [info ] [MainThread]: Required dependencies:
+[0m20:04:13.640151 [debug] [MainThread]: Executing "git --help"
+[0m20:04:13.651675 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:04:13.652091 [debug] [MainThread]: STDERR: "b''"
+[0m20:04:13.652253 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:04:13.652400 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:04:13.652747 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m20:04:13.652863 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "jaffle_shop", target "dev" invalid: None is not of type 'integer'
+
+
+[0m20:04:13.652972 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/samueldiasiluagmail.com/tiaboule-data-platform/dbt_project.yml> not found
+
+[0m20:04:13.660244 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.1340918, "process_in_blocks": "0", "process_kernel_time": 0.14228, "process_mem_max_rss": "116604928", "process_out_blocks": "0", "process_user_time": 0.562665}
+[0m20:04:13.660537 [debug] [MainThread]: Command `dbt debug` failed at 20:04:13.660493 after 0.13 seconds
+[0m20:04:13.660729 [debug] [MainThread]: Flushing usage events
+[0m20:36:47.247193 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:36:47.259553 | 8e93b37f-bc32-4378-a268-a59de07dd58f ==============================
+[0m20:36:47.259553 [info ] [MainThread]: Running with dbt=1.11.7
+[0m20:36:47.260057 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'warn_error': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'no_print': 'None', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'introspect': 'True', 'fail_fast': 'False', 'static_parser': 'True', 'target_path': 'None', 'quiet': 'False', 'version_check': 'True', 'profiles_dir': '/Users/samueldiasiluagmail.com/.dbt', 'debug': 'False'}
+[0m20:36:47.269632 [info ] [MainThread]: dbt version: 1.11.7
+[0m20:36:47.269847 [info ] [MainThread]: python version: 3.12.13
+[0m20:36:47.269960 [info ] [MainThread]: python path: /Users/samueldiasiluagmail.com/tiaboule-data-platform/.venv/bin/python3.12
+[0m20:36:47.270053 [info ] [MainThread]: os info: macOS-26.2-arm64-arm-64bit
+[0m20:36:47.308411 [info ] [MainThread]: Using profiles dir at /Users/samueldiasiluagmail.com/.dbt
+[0m20:36:47.308602 [info ] [MainThread]: Using profiles.yml file at /Users/samueldiasiluagmail.com/.dbt/profiles.yml
+[0m20:36:47.308696 [info ] [MainThread]: Using dbt_project.yml file at /Users/samueldiasiluagmail.com/tiaboule-data-platform/dbt_project.yml
+[0m20:36:47.308792 [info ] [MainThread]: Configuration:
+[0m20:36:47.308875 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m20:36:47.308959 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:36:47.309037 [info ] [MainThread]: Required dependencies:
+[0m20:36:47.309148 [debug] [MainThread]: Executing "git --help"
+[0m20:36:47.322165 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:36:47.322630 [debug] [MainThread]: STDERR: "b''"
+[0m20:36:47.322801 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:36:47.322943 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:36:47.323125 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m20:36:47.323219 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "jaffle_shop", target "dev" invalid: None is not of type 'integer'
+
+
+[0m20:36:47.323308 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/samueldiasiluagmail.com/tiaboule-data-platform/dbt_project.yml> not found
+
+[0m20:36:47.325375 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.099681206, "process_in_blocks": "0", "process_kernel_time": 0.124165, "process_mem_max_rss": "116686848", "process_out_blocks": "0", "process_user_time": 0.615854}
+[0m20:36:47.325712 [debug] [MainThread]: Command `dbt debug` failed at 20:36:47.325661 after 0.10 seconds
+[0m20:36:47.325935 [debug] [MainThread]: Flushing usage events
