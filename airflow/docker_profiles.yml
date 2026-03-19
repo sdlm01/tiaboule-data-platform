@@ -1,0 +1,12 @@
+dbt_tiaboule:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: tiaboule_user
+      password: tiaboule_2025
+      dbname: tiaboule
+      schema: public
+      threads: 4
